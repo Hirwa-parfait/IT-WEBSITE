@@ -1,0 +1,908 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>TECHNOVA Solutions</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            background-color: white;
+            color: #333;
+        }
+        header {
+            display: flex;
+            align-items: center;
+            padding: 10px 40px;
+            background-color: #dceeff;
+            gap: 15px;
+        }
+
+        header img {
+            height: 75px;
+            width: 85px;
+        }
+
+        header h1 {
+            font-size: 25px;
+            color: #004b91;
+            line-height: 1.1;
+        }
+
+        .nav {
+            display: flex;
+            gap: 25px;
+            margin-left: auto;
+        }
+
+        .nav a {
+            text-decoration: none;
+            color: #222;
+            font-size: 15px;
+            font-weight: bold;
+        }
+
+        .nav a:hover {
+            color: #0074d9;
+        }
+
+        .banner {
+            position: relative;
+        }
+
+        .banner img {
+            width: 100%;
+            height: 350px;
+            object-fit: cover;
+            display: block;
+        }
+
+        .start {
+            position: absolute;
+            top: 70%;
+            left: 8%;
+            padding: 13px 30px;
+            background-color: #0879d1;
+            color: white;
+            border: none;
+            border-radius: 25px;
+            cursor: pointer;
+        }
+
+        .start:hover {
+            background-color: #004b91;
+        }
+
+        .information {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 60px 8%;
+            gap: 60px;
+            background-color: #f1f7ff;
+        }
+
+        #aboutus {
+            width: 55%;
+        }
+
+        #aboutus h2,
+        .service h2 {
+            color: #0056a6;
+            font-size: 30px;
+        }
+
+        #aboutus p {
+            font-size: 16px;
+            line-height: 1.9;
+        }
+
+        .learn {
+            background-color: #0879d1;
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .learn:hover {
+            background-color: #00284d;
+        }
+
+        .service {
+            width: 40%;
+            background-color: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.1);
+        }
+
+        .service ul {
+            line-height: 2.5;
+            font-size: 16px;
+        }
+
+        .projects {
+            padding: 60px 7%;
+            text-align: center;
+        }
+
+        .projects h2 {
+            color: #0056a6;
+            font-size: 30px;
+        }
+
+        .project-container {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            flex-wrap: wrap;
+            margin-top: 35px;
+        }
+
+        .project-card {
+            width: 280px;
+            background-color: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.1);
+            text-align: left;
+        }
+
+        .project-card img {
+            width: 100%;
+            height: 170px;
+            object-fit: cover;
+        }
+
+        
+        .work {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 50px;
+            padding: 60px 6%;
+            background-color: #f1f7ff;
+        }
+
+        .process {
+            width: 60%;
+        }
+
+        .process h1 {
+            color: #0056a6;
+            text-align: center;
+            font-size: 28px;
+        }
+
+        .process table {
+            width: 100%;
+            border-collapse: collapse;
+            background-color: white;
+        }
+
+        .process th {
+            background-color: #0066b3;
+            color: white;
+            padding: 15px;
+        }
+
+        .process td {
+            padding: 15px;
+            border: 1px solid #ddd;
+            text-align: center;
+        }
+
+        .process tr:hover {
+            background-color: #eaf4ff;
+        }
+
+        .why {
+            width: 35%;
+            background-color: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+        }
+
+        .why h1 {
+            color: #0056a6;
+        }
+
+        .why ul {
+            line-height: 2.3;
+            padding-left: 22px;
+        }
+
+        .why h4 {
+            color: #0066b3;
+            text-align: center;
+            font-size: 19px;
+            line-height: 1.5;
+        }
+
+        .team {
+            padding: 60px 7%;
+            text-align: center;
+        }
+
+        .team h2 {
+            color: #0056a6;
+            font-size: 30px;
+        }
+
+        .team-container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+            margin-top: 30px;
+        }
+
+        .team-card {
+            width: 220px;
+            padding: 20px;
+            background-color: #f1f7ff;
+            border-radius: 10px;
+        }
+
+        .team-card img {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+
+        .team-card h3 {
+            color: #0056a6;
+        }
+
+        .testimonials {
+            background-color: #eaf4ff;
+            padding: 60px 7%;
+            text-align: center;
+        }
+
+        .testimonials h2 {
+            color: #0056a6;
+            font-size: 30px;
+        }
+
+        .review-container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+            margin-top: 30px;
+        }
+
+        .review {
+            width: 300px;
+            background-color: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+        }
+
+        .review p {
+            line-height: 1.7;
+        }
+
+        .review h4 {
+            color: #0056a6;
+        }
+
+        .faq {
+            padding: 60px 10%;
+        }
+
+        .faq h2 {
+            text-align: center;
+            color: #0056a6;
+            font-size: 30px;
+        }
+
+        .faq details {
+            background-color: #f1f7ff;
+            padding: 18px;
+            margin: 15px 0;
+            border-radius: 7px;
+        }
+
+        .faq summary {
+            color: #0056a6;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        .faq details p {
+            line-height: 1.7;
+        }
+
+        .contact-form {
+            background-color: #eaf4ff;
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        .contact-form h2 {
+            color: #0056a6;
+            font-size: 30px;
+        }
+
+        .contact-form form {
+            width: 450px;
+            max-width: 100%;
+            margin: 30px auto;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .contact-form input,
+        .contact-form textarea {
+            padding: 13px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            font-size: 15px;
+            font-family: Arial, sans-serif;
+        }
+
+        .contact-form textarea {
+            height: 130px;
+            resize: vertical;
+        }
+
+        .contact-form button {
+            background-color: #0879d1;
+            color: white;
+            padding: 13px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .contact-form button:hover {
+            background-color: #004b91;
+        }
+
+        .ending {
+            display: flex;
+            justify-content: space-around;
+            align-items: flex-start;
+            flex-wrap: wrap;
+            gap: 30px;
+            padding: 10px 5px;
+            background-color: #003b70;
+            color: white;
+        }
+
+        .ending h1 {
+            font-size: 22px;
+        }
+
+        .ending p {
+            line-height: 1.8;
+            color: #e0ecf7;
+        }
+
+        .final img {
+            width: 65px;
+            height: 65px;
+        }
+
+        .icons {
+            display: flex;
+            gap: 15px;
+        }
+
+        .icons img {
+            width: 28px;
+            height: 28px;
+        }
+
+        footer {
+            text-align: center;
+            background-color: #00284d;
+            color: white;
+            padding: 18px;
+            font-size: 14px;
+        }
+
+        @media (max-width: 768px) {
+
+            header {
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            .nav {
+                width: 100%;
+                justify-content: center;
+                flex-wrap: wrap;
+                margin: 10px 0;
+                gap: 15px;
+            }
+
+            .information,
+            .work {
+                flex-direction: column;
+                padding: 35px 20px;
+            }
+
+            #aboutus,
+            .service,
+            .process,
+            .why {
+                width: 100%;
+            }
+
+            .process {
+                overflow-x: auto;
+            }
+
+            .process table {
+                min-width: 450px;
+            }
+
+            .banner img {
+                height: 250px;
+            }
+
+            .ending {
+                flex-direction: column;
+            }
+
+            .final {
+                flex-direction: row;
+            }
+
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <header>
+
+        <img src="logo.png" alt="TECHNOVA logo">
+
+        <div>
+            <h1>TECHNOVA<br>Solutions</h1>
+        </div>
+
+        <nav class="nav">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#projects">Projects</a>
+            <a href="#packages">Packages</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+    </header>
+
+    <section class="banner" id="home">
+
+        <img src="banner.png" alt="Technology banner">
+
+        <button class="start">Get started</button>
+
+    </section>
+
+    <section class="information" id="about">
+
+        <div id="aboutus">
+
+            <h2>About Us</h2>
+
+            <p>
+                TECHNOVA Solutions is an IT company based in
+                Kigali. We build websites and software, set up
+                computer networks, protect systems from attacks
+                and design graphics for businesses that need
+                to look good and work well online.
+            </p>
+
+            <button class="learn">Learn more</button>
+
+        </div>
+
+
+        <div class="service" id="services">
+
+            <h2>Our Services</h2>
+
+            <ol>
+                <li>Web development</li>
+                <li>Cloud solutions</li>
+                <li>Cybersecurity</li>
+                <li>Networking services</li>
+            </ol>
+
+        </div>
+
+    </section>
+
+    <section class="projects" id="projects">
+
+        <h2>Our Projects</h2>
+
+        <p>Here is some of the work we do for our clients.</p>
+
+        <div class="project-container">
+
+            <div class="project-card">
+
+                <img src="sod.jpg" alt="Website project">
+
+                <h3>Website Development</h3>
+
+                <p>
+                    We build clean websites that open well on
+                    phones and computers, for companies and
+                    for individuals.
+                </p>
+
+            </div>
+
+
+            <div class="project-card">
+
+                <img src="CYBER.jpg" alt="Software project">
+
+                <h3>Cybersecurity</h3>
+
+                <p>
+                    We guard your networks and data, and we
+                    look for weak points before attackers
+                    find them.
+                </p>
+
+            </div>
+
+
+            <div class="project-card">
+
+                <img src="graphic.jpg" alt="Graphic design project">
+
+                <h3>Graphic Design</h3>
+
+                <p>
+                    We make logos, posters and adverts that
+                    help your brand get noticed.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="work" id="packages">
+
+        <div class="process">
+
+            <h1>OUR PACKAGES</h1>
+
+            <table>
+
+                <tr>
+                    <th>Package</th>
+                    <th>Features</th>
+                    <th>Price</th>
+                </tr>
+
+                <tr>
+                    <td>Basic</td>
+                    <td>Website</td>
+                    <td>$90 per month</td>
+                </tr>
+
+                <tr>
+                    <td>Business</td>
+                    <td>Advanced features</td>
+                    <td>$200 per month</td>
+                </tr>
+
+                <tr>
+                    <td>Enterprise</td>
+                    <td>Full solutions, 24/7 support</td>
+                    <td>$500 per month</td>
+                </tr>
+
+            </table>
+
+        </div>
+
+
+        <div class="why">
+
+            <h1>Why Choose Us?</h1>
+
+            <ul>
+                <li>A team that knows its work</li>
+                <li>Ideas that fit your business</li>
+                <li>Help whenever you need it</li>
+                <li>Prices small businesses can afford</li>
+                <li>Clients who come back to us</li>
+            </ul>
+
+            <h4>
+                "YOUR SUCCESS<br>
+                IS OUR PRIORITY"
+            </h4>
+
+        </div>
+
+    </section>
+
+    <section class="team">
+
+        <h2>Meet Our Team</h2>
+
+        <p>These are the people who turn your ideas into working technology.</p>
+
+        <div class="team-container">
+
+            <div class="team-card">
+
+                <img src="profile.png" alt="Managing Director">
+
+                <h3>HIRWA NTWALI Parfait</h3>
+
+                <p>Managing Director</p>
+
+            </div>
+
+
+            <div class="team-card">
+
+                <img src="profile.png" alt="Web Developer">
+
+                <h3>MWISENEZA Joseph</h3>
+
+                <p>Web Developer</p>
+
+            </div>
+
+
+            <div class="team-card">
+
+                <img src="profile.png" alt="Graphic Designer">
+
+                <h3>GANZA Blandon</h3>
+
+                <p>Graphic Designer</p>
+
+            </div>
+
+
+            <div class="team-card">
+
+                <img src="profile.png" alt="Network Administrator">
+
+                <h3>RUBANGUKA Marie Claire</h3>
+
+                <p>Cybersecurity Administrator</p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="testimonials">
+
+        <h2>What Our Clients Say</h2>
+
+        <div class="review-container">
+
+            <div class="review">
+
+                <p>
+                    "TECHNOVA provided an excellent website
+                    for our business."
+                </p>
+
+                <h4>NIYONIZERA Claude</h4>
+
+                <p>Business Owner</p>
+
+            </div>
+
+
+            <div class="review">
+
+                <p>
+                    "Their services helped us improve
+                    our business operations."
+                </p>
+
+                <h4>MUGISHA Hassan</h4>
+
+                <p>Company Manager</p>
+
+            </div>
+
+
+            <div class="review">
+
+                <p>
+                    "The team was professional and
+                    delivered quality work."
+                </p>
+
+                <h4>BUTERA Joshua</h4>
+
+                <p>Customer</p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="faq">
+
+        <h2>Frequently Asked Questions</h2>
+
+        <details>
+
+            <summary>How can I request a website?</summary>
+
+            <p>
+                Fill in the contact form below and tell us
+                what you want the website to do. We will
+                reply to discuss the details.
+            </p>
+
+        </details>
+
+
+        <details>
+
+            <summary>How long does website development take?</summary>
+
+            <p>
+                A small website can be ready quickly, while a
+                bigger project with many pages and features
+                needs more time. We give you an estimate once
+                we know what you need.
+            </p>
+
+        </details>
+
+
+        <details>
+
+            <summary>Do you provide technical support?</summary>
+
+            <p>
+                Yes. If something stops working or you need
+                a change, contact us and we will help.
+            </p>
+
+        </details>
+
+
+        <details>
+
+            <summary>Can I customize my package?</summary>
+
+            <p>
+                Yes. Tell us what you need and we will
+                adjust a package to match it.
+            </p>
+
+        </details>
+
+    </section>
+
+    <section class="contact-form" id="contact">
+
+        <h2>Contact Us</h2>
+
+        <p>Tell us about your project and we will get back to you.</p>
+
+        <form>
+
+            <input type="text"
+                   placeholder="Enter your name"
+                   required>
+
+            <input type="email"
+                   placeholder="Enter your email"
+                   required>
+
+            <input type="text"
+                   placeholder="Subject">
+
+            <textarea placeholder="Write your message"></textarea>
+
+            <button type="submit">Send Message</button>
+
+        </form>
+
+    </section>
+
+    <section class="ending">
+
+        <div class="final">
+
+            <img src="logo.png" alt="TECHNOVA logo">
+
+            <h1>TECHNOVA</h1>
+
+            <p>Solutions</p>
+
+        </div>
+
+
+        <div>
+
+            <h1>Contact Us</h1>
+
+            <p>
+                Kigali, Rwanda<br>
+                technova@gmail.com<br>
+                0739033838
+            </p>
+
+        </div>
+
+
+        <div>
+
+            <h1>Follow Us</h1>
+
+            <div class="icons">
+
+                <a href="https://www.instagram.com">
+                    <img src="instagram.svg" alt="Instagram">
+                </a>
+
+                <a href="https://www.youtube.com">
+                    <img src="youtube.svg" alt="YouTube">
+                </a>
+
+                <a href="https://www.x.com">
+                    <img src="twitter icon.svg" alt="X">
+                </a>
+
+                <a href="https://www.linkedin.com">
+                    <img src="linkedin.svg" alt="LinkedIn">
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <footer>
+
+        &copy; 2026 TECHNOVA Solutions. All rights reserved.
+
+    </footer>
+
+</body>
+
+</html>
