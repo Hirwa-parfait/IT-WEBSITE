@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>contact</title>
+    <style>
+        header {
+            display: flex;
+            align-items: center;
+            padding: 10px 40px;
+            background-color: #dceeff;
+            gap: 15px;
+        }
+
+        header img {
+            height: 75px;
+            width: 85px;
+        }
+
+        header h1 {
+            font-size: 25px;
+            color: #004b91;
+            line-height: 1.1;
+        }
+
+        .nav {
+            display: flex;
+            gap: 25px;
+            margin-left: auto;
+        }
+
+        .nav a {
+            text-decoration: none;
+            color: #222;
+            font-size: 15px;
+            font-weight: bold;
+        }
+
+        /* Contact introduction */
+
+        .contact-intro {
+            text-align: center;
+            padding: 40px 20px;
+            background-color: #f0f7ff;
+        }
+
+        .contact-intro h2 {
+            color: #004b91;
+            font-size: 32px;
+        }
+
+        .contact-intro p {
+            max-width: 750px;
+            margin: auto;
+            line-height: 1.7;
+        }
+
+
+        /* Main contact section */
+
+        .contact-section {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            padding: 50px 8%;
+            flex-wrap: wrap;
+        }
+
+
+        /* Contact information */
+
+        .contact-info {
+            flex: 1;
+            min-width: 280px;
+        }
+
+        .contact-info h2 {
+            color: #004b91;
+        }
+
+        .contact-info p {
+            line-height: 1.7;
+        }
+
+        .contact-item {
+            background-color: #f0f7ff;
+            padding: 12px 18px;
+            margin-top: 15px;
+            border-left: 4px solid #0074d9;
+            border-radius: 5px;
+        }
+
+        .contact-item h3 {
+            color: #004b91;
+            margin-bottom: 5px;
+        }
+
+
+        /* Contact form */
+
+        .contact-form {
+            flex: 1;
+            min-width: 280px;
+            background-color: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 3px 12px rgba(0, 0, 0, 0.1);
+        }
+
+        .contact-form h2 {
+            color: #004b91;
+        }
+
+        .contact-form p {
+            line-height: 1.6;
+        }
+
+        .contact-form form {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .contact-form label {
+            margin-top: 15px;
+            margin-bottom: 7px;
+            font-weight: bold;
+        }
+
+        .contact-form input,
+        .contact-form select,
+        .contact-form textarea {
+            padding: 12px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            font-family: Arial, sans-serif;
+            font-size: 14px;
+            width: 100%;
+        }
+
+        .contact-form textarea {
+            resize: vertical;
+        }
+
+        .contact-form input:focus,
+        .contact-form select:focus,
+        .contact-form textarea:focus {
+            outline: none;
+            border-color: #0074d9;
+        }
+
+        .contact-form button {
+            margin-top: 20px;
+            padding: 13px;
+            background-color: #004b91;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        .contact-form button:hover {
+            background-color: #0074d9;
+        }
+
+
+        /* Bottom message */
+
+        .contact-bottom {
+            text-align: center;
+            padding: 35px 10%;
+            background-color: #eaf4ff;
+        }
+
+        .contact-bottom h2 {
+            color: #004b91;
+        }
+
+        .contact-bottom p {
+            line-height: 1.7;
+        }
+        .ending {
+            display: flex;
+            justify-content: space-around;
+            align-items: flex-start;
+            flex-wrap: wrap;
+            gap: 30px;
+            padding: 10px 5px;
+            background-color: #003b70;
+            color: white;
+        }
+
+        .ending h1 {
+            font-size: 22px;
+        }
+
+        .ending p {
+            line-height: 1.8;
+            color: #e0ecf7;
+        }
+
+        .final img {
+            width: 65px;
+            height: 65px;
+        }
+
+        .icons {
+            display: flex;
+            gap: 15px;
+        }
+
+        .icons img {
+            width: 28px;
+            height: 28px;
+        }
+
+        footer {
+            text-align: center;
+            background-color: #00284d;
+            color: white;
+            padding: 18px;
+            font-size: 14px;
+        }
+
+
+        /* Responsive design */
+
+        @media (max-width: 700px) {
+
+            .contact-section {
+                flex-direction: column;
+                padding: 30px 5%;
+            }
+
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+
+        <img src="logo.png" alt="TECHNOVA logo">
+
+        <div>
+            <h1>TECHNOVA<br>Solutions</h1>
+        </div>
+
+        <nav class="nav">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="service.html">Services</a>
+            <a href="project.html">Projects</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+
+    </header>
+
+    <!-- Contact introduction -->
+
+    <section class="contact-intro">
+
+        <h2>Contact Us</h2>
+
+        <p>
+            We would love to hear from you! Whether you need
+            a website, software development, networking or
+            cybersecurity services, our team is ready to help.
+            Get in touch with us today.
+        </p>
+
+    </section>
+
+
+    <!-- Main contact section -->
+
+    <section class="contact-section">
+
+        <!-- Company contact information -->
+
+        <div class="contact-info">
+
+            <h2>Get In Touch</h2>
+
+            <p>
+                Have questions or need assistance?
+                You can reach us through the following
+                contact details.
+            </p>
+
+            <div class="contact-item">
+
+                <h3>Our Location</h3>
+
+                <p>Kigali, Rwanda</p>
+
+            </div>
+
+
+            <div class="contact-item">
+
+                <h3>Phone Number</h3>
+
+                <p>+250 730 338 999</p>
+
+            </div>
+
+
+            <div class="contact-item">
+
+                <h3>Email Address</h3>
+
+                <p>technovasolutions@example.com</p>
+
+            </div>
+
+
+            <div class="contact-item">
+
+                <h3>Working Hours</h3>
+
+                <p>Monday - Friday: 8:00 AM - 5:00 PM</p>
+
+            </div>
+
+        </div>
+
+
+        <!-- Customer message form -->
+
+        <div class="contact-form">
+
+            <h2>Send Us a Message</h2>
+
+            <p>
+                Fill in the form below and tell us
+                how we can help you.
+            </p>
+
+            <form action="#" method="post">
+
+                <label for="name">Full Name</label>
+
+                <input type="text" id="name" placeholder="Enter your full name" required>
+
+
+                <label for="email">Email Address</label>
+
+                <input type="email" id="email" placeholder="Enter your email" required>
+
+
+                <label for="phone">Phone Number</label>
+
+                <input type="tel" id="phone" placeholder="Enter your phone number">
+
+
+                <label for="service">Service Required</label>
+
+                <select id="service" required>
+
+                    <option value="">Choose a service</option>
+
+                    <option>Web Development</option>
+
+                    <option>Software Development</option>
+
+                    <option>Cybersecurity</option>
+
+                    <option>Computer Networking</option>
+
+                    <option>Computer Maintenance</option>
+
+                    <option>IT Consultancy</option>
+
+                    <option>Other</option>
+
+                </select>
+
+
+                <label for="message">Your Message</label>
+
+                <textarea id="message" rows="5" placeholder="Write your message here..." required></textarea>
+
+
+                <button type="submit">Send Message</button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+
+    <!-- Additional contact message -->
+
+    <section class="contact-bottom">
+
+        <h2>Let's Work Together!</h2>
+
+        <p>
+            At TECHNOVA Solutions, we believe every great
+            project starts with a conversation. Contact us
+            today and let us help you find the right
+            technology solution for your needs.
+        </p>
+
+    </section>
+    <section class="ending">
+
+        <div class="final">
+
+            <img src="logo.png" alt="TECHNOVA logo">
+
+            <h1>TECHNOVA</h1>
+
+            <p>Solutions</p>
+
+        </div>
+
+
+        <div>
+
+            <h1>Contact Us</h1>
+
+            <p>
+                Kigali, Rwanda<br>
+                technova@gmail.com<br>
+                0739033838
+            </p>
+
+        </div>
+
+
+        <div>
+
+            <h1>Follow Us</h1>
+
+            <div class="icons">
+
+                <a href="https://www.instagram.com">
+                    <img src="instagram.svg" alt="Instagram">
+                </a>
+
+                <a href="https://www.youtube.com">
+                    <img src="youtube.svg" alt="YouTube">
+                </a>
+
+                <a href="https://www.x.com">
+                    <img src="twitter icon.svg" alt="X">
+                </a>
+
+                <a href="https://www.linkedin.com">
+                    <img src="linkedin.svg" alt="LinkedIn">
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <footer>
+
+        &copy; 2026 TECHNOVA Solutions. All rights reserved.
+
+    </footer>
+
+</body>
+
+</html>

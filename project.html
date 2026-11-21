@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            background-color: white;
+            color: #333;
+        }
+
+        header {
+            display: flex;
+            align-items: center;
+            padding: 10px 40px;
+            background-color: #dceeff;
+            gap: 15px;
+        }
+
+        header img {
+            height: 75px;
+            width: 85px;
+        }
+
+        header h1 {
+            font-size: 25px;
+            color: #004b91;
+            line-height: 1.1;
+        }
+
+        .nav {
+            display: flex;
+            gap: 25px;
+            margin-left: auto;
+        }
+
+        .nav a {
+            text-decoration: none;
+            color: #222;
+            font-size: 15px;
+            font-weight: bold;
+        }
+
+        .nav a:hover {
+            color: #0074d9;
+        }
+
+        /* Projects introduction */
+
+        .project-intro {
+            text-align: center;
+            padding: 40px 20px;
+            background-color: #f0f7ff;
+        }
+
+        .project-intro h2 {
+            color: #004b91;
+            font-size: 32px;
+        }
+
+        .project-intro p {
+            max-width: 750px;
+            margin: auto;
+            line-height: 1.7;
+        }
+
+
+        /* Projects section */
+
+        .projects {
+            padding: 40px 7%;
+        }
+
+        .projects h2 {
+            text-align: center;
+            color: #004b91;
+            margin-bottom: 35px;
+        }
+
+        .project-container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+        }
+
+        .project-card {
+            width: 300px;
+            border: 1px solid #ddd;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+            transition: 0.3s;
+        }
+
+        .project-card:hover {
+            transform: translateY(-7px);
+        }
+
+        .project-card img {
+            width: 100%;
+            height: 190px;
+            object-fit: cover;
+        }
+
+        .project-info {
+            padding: 18px;
+        }
+
+        .project-info h3 {
+            color: #004b91;
+        }
+
+        .project-info p {
+            font-size: 14px;
+            line-height: 1.6;
+        }
+
+        .technology {
+            color: #0074d9;
+            font-weight: bold;
+        }
+
+
+        /* Contact message */
+
+        .project-message {
+            text-align: center;
+            padding: 35px 10%;
+            background-color: #eaf4ff;
+        }
+
+        .project-message h2 {
+            color: #004b91;
+        }
+
+        .project-message p {
+            line-height: 1.7;
+        }
+
+        .project-message a {
+            display: inline-block;
+            background-color: #004b91;
+            color: white;
+            padding: 12px 22px;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+
+        .project-message a:hover {
+            background-color: #0074d9;
+        }
+        .ending {
+            display: flex;
+            justify-content: space-around;
+            align-items: flex-start;
+            flex-wrap: wrap;
+            gap: 30px;
+            padding: 10px 5px;
+            background-color: #003b70;
+            color: white;
+        }
+
+        .ending h1 {
+            font-size: 22px;
+        }
+
+        .ending p {
+            line-height: 1.8;
+            color: #e0ecf7;
+        }
+
+        .final img {
+            width: 65px;
+            height: 65px;
+        }
+
+        .icons {
+            display: flex;
+            gap: 15px;
+        }
+
+        .icons img {
+            width: 28px;
+            height: 28px;
+        }
+
+        footer {
+            text-align: center;
+            background-color: #00284d;
+            color: white;
+            padding: 18px;
+            font-size: 14px;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+
+        <img src="logo.png" alt="TECHNOVA logo">
+
+        <div>
+            <h1>TECHNOVA<br>Solutions</h1>
+        </div>
+
+        <nav class="nav">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="service.html">Services</a>
+            <a href="project.html">Projects</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+
+    </header>
+
+    <!-- Projects introduction -->
+
+    <section class="project-intro">
+
+        <h2>Our Projects</h2>
+
+        <p>
+            At TECHNOVA Solutions, we turn ideas into useful
+            technology solutions. Explore some of our projects
+            and discover how we use technology to solve problems
+            and improve businesses.
+        </p>
+
+    </section>
+
+
+    <!-- Projects display -->
+
+    <section class="projects">
+
+        <h2>Explore Our Work</h2>
+
+        <div class="project-container">
+
+            <div class="project-card">
+
+                <img src="school.jpg" alt="School Management System">
+
+                <div class="project-info">
+                    <h3>School Management System</h3>
+
+                    <p>
+                        A digital platform that helps schools manage
+                        student records, teachers, attendance and
+                        academic performance.
+                    </p>
+
+                    <p class="technology">
+                        HTML | CSS | JavaScript | PHP
+                    </p>
+                </div>
+
+            </div>
+
+
+            <div class="project-card">
+
+                <img src="ecommerce.jpg" alt="E-commerce Website">
+
+                <div class="project-info">
+                    <h3>E-commerce Website</h3>
+
+                    <p>
+                        An online shopping platform where customers
+                        can browse products, check prices and
+                        purchase items conveniently.
+                    </p>
+
+                    <p class="technology">
+                        HTML | CSS | JavaScript
+                    </p>
+                </div>
+
+            </div>
+
+
+            <div class="project-card">
+
+                <img src="hospital.jpg" alt="Hospital Management System">
+
+                <div class="project-info">
+                    <h3>Hospital Management System</h3>
+
+                    <p>
+                        A system designed to help healthcare facilities
+                        organize patient records, appointments and
+                        other important information.
+                    </p>
+
+                    <p class="technology">
+                        HTML | CSS | PHP | MySQL
+                    </p>
+                </div>
+
+            </div>
+
+
+            <div class="project-card">
+
+                <img src="business.jpg" alt="Business Website">
+
+                <div class="project-info">
+                    <h3>Business Website</h3>
+
+                    <p>
+                        A professional website that helps businesses
+                        introduce their services, attract customers
+                        and improve their online presence.
+                    </p>
+
+                    <p class="technology">
+                        HTML | CSS | JavaScript
+                    </p>
+                </div>
+
+            </div>
+
+
+            <div class="project-card">
+
+                <img src="network.jpg" alt="Computer Networking">
+
+                <div class="project-info">
+                    <h3>Computer Networking</h3>
+
+                    <p>
+                        A networking solution that connects computers
+                        and devices to allow easy communication and
+                        information sharing.
+                    </p>
+
+                    <p class="technology">
+                        LAN | Network Configuration
+                    </p>
+                </div>
+
+            </div>
+
+
+            <div class="project-card">
+
+                <img src="CYBER.jpg" alt="Cybersecurity">
+
+                <div class="project-info">
+                    <h3>Cybersecurity Solutions</h3>
+
+                    <p>
+                        Security solutions that help businesses
+                        protect their digital information and
+                        improve computer system security.
+                    </p>
+
+                    <p class="technology">
+                        Security Auditing | Monitoring
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Contact message -->
+
+    <section class="project-message">
+
+        <h2>Have a Project in Mind?</h2>
+
+        <p>
+            Do you have an idea that you want to turn into reality?
+            TECHNOVA Solutions is ready to help you develop
+            reliable technology solutions for your business.
+        </p>
+
+        <a href="contact.html">Work With Us</a>
+
+    </section>
+    <section class="ending">
+
+        <div class="final">
+
+            <img src="logo.png" alt="TECHNOVA logo">
+
+            <h1>TECHNOVA</h1>
+
+            <p>Solutions</p>
+
+        </div>
+
+
+        <div>
+
+            <h1>Contact Us</h1>
+
+            <p>
+                Kigali, Rwanda<br>
+                technova@gmail.com<br>
+                0739033838
+            </p>
+
+        </div>
+
+
+        <div>
+
+            <h1>Follow Us</h1>
+
+            <div class="icons">
+
+                <a href="https://www.instagram.com">
+                    <img src="instagram.svg" alt="Instagram">
+                </a>
+
+                <a href="https://www.youtube.com">
+                    <img src="youtube.svg" alt="YouTube">
+                </a>
+
+                <a href="https://www.x.com">
+                    <img src="twitter icon.svg" alt="X">
+                </a>
+
+                <a href="https://www.linkedin.com">
+                    <img src="linkedin.svg" alt="LinkedIn">
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <footer>
+
+        &copy; 2026 TECHNOVA Solutions. All rights reserved.
+
+    </footer>
+
+</body>
+
+</html>
