@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            background-color: white;
+            color: #333;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            background-color: white;
+            color: #333;
+        }
+        header{
+            display:flex;
+            align-items: center;
+            padding:10px 40px;
+            gap:15px;
+            background-color: #dceeff;
+        }
+
+        header img {
+            height: 75px;
+            width: 85px;
+        }
+
+        header h1 {
+            font-size: 25px;
+            color: #004b91;
+            line-height: 1.1;
+        }
+
+        .nav {
+            display: flex;
+            gap: 25px;
+            margin-left: auto;
+        }
+
+        .nav a {
+            text-decoration: none;
+            color: #222;
+            font-size: 15px;
+            font-weight: bold;
+        }
+
+        .nav a:hover {
+            color: #0074d9;
+        }
+
+        /* ABOUT SECTION */
+
+        #about {
+            padding: 40px;
+            background-color: #f4f8fc;
+        }
+
+        #about h2 {
+            text-align: center;
+            color: #004b91;
+            font-size: 30px;
+            margin-bottom: 30px;
+        }
+
+        .about-container {
+            display: flex;
+            align-items: center;
+            gap: 30px;
+            margin-bottom: 35px;
+        }
+
+        .about-image {
+            flex: 1;
+        }
+
+        .about-image img {
+            width: 100%;
+            height: 280px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        .about-text {
+            flex: 1;
+        }
+
+        .about-text h3,
+        .about-details h3 {
+            color: #004b91;
+            font-size: 22px;
+        }
+
+        .about-text p {
+            font-size: 16px;
+            line-height: 1.7;
+            color: #444;
+        }
+
+        .about-details {
+            background-color: white;
+            padding: 20px;
+            margin-bottom: 25px;
+            border-radius: 8px;
+        }
+
+        .about-details ol,
+        .about-details ul {
+            line-height: 2;
+            font-size: 16px;
+        }
+
+        /* TABLE */
+
+        .about-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+
+        .about-table th {
+            background-color: #004b91;
+            color: white;
+            padding: 12px;
+            text-align: left;
+        }
+
+        .about-table td {
+            padding: 12px;
+            border: 1px solid #ddd;
+        }
+
+        .about-table tr:nth-child(even) {
+            background-color: #eaf3fc;
+        }
+        .ending {
+            display: flex;
+            justify-content: space-around;
+            align-items: flex-start;
+            flex-wrap: wrap;
+            gap: 30px;
+            padding: 10px 5px;
+            background-color: #003b70;
+            color: white;
+        }
+
+        .ending h1 {
+            font-size: 22px;
+        }
+
+        .ending p {
+            line-height: 1.8;
+            color: #e0ecf7;
+        }
+
+        .final img {
+            width: 65px;
+            height: 65px;
+        }
+
+        .icons {
+            display: flex;
+            gap: 15px;
+        }
+
+        .icons img {
+            width: 28px;
+            height: 28px;
+        }
+
+        footer {
+            text-align: center;
+            background-color: #00284d;
+            color: white;
+            padding: 18px;
+            font-size: 14px;
+        }
+
+        /* RESPONSIVE DESIGN */
+
+        @media (max-width: 768px) {
+
+            .about-container {
+                flex-direction: column;
+            }
+
+            #about {
+                padding: 20px;
+            }
+
+            .about-image img {
+                height: 220px;
+            }
+
+            .about-table {
+                font-size: 13px;
+            }
+
+        }
+        .ending {
+            display: flex;
+            justify-content: space-around;
+            align-items: flex-start;
+            flex-wrap: wrap;
+            gap: 30px;
+            padding: 10px 5px;
+            background-color: #003b70;
+            color: white;
+        }
+
+        .ending h1 {
+            font-size: 22px;
+        }
+
+        .ending p {
+            line-height: 1.8;
+            color: #e0ecf7;
+        }
+
+        .final img {
+            width: 65px;
+            height: 65px;
+        }
+
+        .icons {
+            display: flex;
+            gap: 15px;
+        }
+
+        .icons img {
+            width: 28px;
+            height: 28px;
+        }
+
+        footer {
+            text-align: center;
+            background-color: #00284d;
+            color: white;
+            padding: 18px;
+            font-size: 14px;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+
+        <img src="logo.png" alt="TECHNOVA logo">
+
+        <div>
+            <h1>TECHNOVA<br>Solutions</h1>
+        </div>
+
+        <nav class="nav">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="service.html">Services</a>
+            <a href="project.html">Projects</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+
+    </header>
+    <main>
+
+        <!-- ABOUT SECTION -->
+        <section id="about">
+
+            <h2>About TECHNOVA Solutions</h2>
+
+            <div class="about-container">
+
+                <div class="about-image">
+                    <img src="TEAMWORK.jpg" alt="TECHNOVA team working">
+                </div>
+
+                <div class="about-text">
+                    <h3>Who We Are</h3>
+
+                    <p>
+                        TECHNOVA Solutions is a technology company
+                        dedicated to providing modern, reliable and
+                        innovative IT solutions. We help individuals
+                        and businesses use technology to solve problems
+                        and achieve their goals.
+                    </p>
+
+                    <p>
+                        Our mission is to make technology simple,
+                        accessible and useful for everyone.
+                    </p>
+                </div>
+
+            </div>
+
+            <!-- ORDERED LIST -->
+            <div class="about-details">
+
+                <h3>Our Main Objectives</h3>
+
+                <ol>
+                    <li>Provide quality IT solutions.</li>
+                    <li>Develop modern websites and applications.</li>
+                    <li>Offer reliable technical support.</li>
+                    <li>Promote digital innovation.</li>
+                    <li>Help businesses grow through technology.</li>
+                </ol>
+
+            </div>
+
+            <!-- UNORDERED LIST -->
+            <div class="about-details">
+
+                <h3>Our Core Values</h3>
+
+                <ul>
+                    <li>Innovation</li>
+                    <li>Teamwork</li>
+                    <li>Professionalism</li>
+                    <li>Creativity</li>
+                    <li>Customer satisfaction</li>
+                </ul>
+
+            </div>
+
+            <!-- COMPANY TABLE -->
+            <div class="about-details">
+
+                <h3>Our Areas of Expertise</h3>
+
+                <table class="about-table">
+
+                    <tr>
+                        <th>No.</th>
+                        <th>Service</th>
+                        <th>Description</th>
+                    </tr>
+
+                    <tr>
+                        <td>1</td>
+                        <td>Web Development</td>
+                        <td>Creating modern and responsive websites.</td>
+                    </tr>
+
+                    <tr>
+                        <td>2</td>
+                        <td>Networking</td>
+                        <td>Installing and managing computer networks.</td>
+                    </tr>
+
+                    <tr>
+                        <td>3</td>
+                        <td>Graphic Design</td>
+                        <td>Designing logos and digital graphics.</td>
+                    </tr>
+
+                    <tr>
+                        <td>4</td>
+                        <td>IT Support</td>
+                        <td>Solving computer and software problems.</td>
+                    </tr>
+
+                </table>
+
+            </div>
+
+        </section>
+
+    </main>
+    <section class="ending">
+
+        <div class="final">
+
+            <img src="logo.png" alt="TECHNOVA logo">
+
+            <h1>TECHNOVA</h1>
+
+            <p>Solutions</p>
+
+        </div>
+
+
+        <div>
+
+            <h1>Contact Us</h1>
+
+            <p>
+                Kigali, Rwanda<br>
+                technova@gmail.com<br>
+                0739033838
+            </p>
+
+        </div>
+
+
+        <div>
+
+            <h1>Follow Us</h1>
+
+            <div class="icons">
+
+                <a href="https://www.instagram.com">
+                    <img src="instagram.svg" alt="Instagram">
+                </a>
+
+                <a href="https://www.youtube.com">
+                    <img src="youtube.svg" alt="YouTube">
+                </a>
+
+                <a href="https://www.x.com">
+                    <img src="twitter icon.svg" alt="X">
+                </a>
+
+                <a href="https://www.linkedin.com">
+                    <img src="linkedin.svg" alt="LinkedIn">
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <footer>
+
+        &copy; 2026 TECHNOVA Solutions. All rights reserved.
+
+    </footer>
+</body>
+
+</html>

@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Our services</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            background-color: rgb(244, 249, 252);
+            color: #333;
+        }
+        header {
+            display: flex;
+            align-items: center;
+            padding: 10px 40px;
+            background-color: #dceeff;
+            gap: 15px;
+        }
+
+        header img {
+            height: 75px;
+            width: 85px;
+        }
+
+        header h1 {
+            font-size: 25px;
+            color: #004b91;
+            line-height: 1.1;
+        }
+
+        .nav {
+            display: flex;
+            gap: 25px;
+            margin-left: auto;
+        }
+
+        .nav a {
+            text-decoration: none;
+            color: #222;
+            font-size: 15px;
+            font-weight: bold;
+        }
+
+        .nav a:hover {
+            color: #0074d9;
+        }
+
+        h1 {
+            text-align: center;;
+            color: darkblue;
+            margin-top: 30px;
+        }
+
+        body > p {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .services {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            padding: 20px;
+            transition:0.3s;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+        }
+        .service:hover{
+            transform: translateY(-7px);
+        }
+
+        .service {
+            background-color: white;
+            width: 300px;
+            padding: 20px;
+            text-align: center;
+            border-radius: 10px;
+            transition:0.3s;
+        }
+
+        .service img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        .service h2 {
+            color: darkblue;
+        }
+
+        .service p {
+            line-height: 1.6;
+        }
+
+        .ending {
+            display: flex;
+            justify-content: space-around;
+            align-items: flex-start;
+            flex-wrap: wrap;
+            gap: 30px;
+            padding: 10px 5px;
+            background-color: #003b70;
+            color: white;
+        }
+
+        .ending h1 {
+            font-size: 22px;
+            color:aliceblue;
+        }
+
+        .ending p {
+            line-height: 1.8;
+            color: #e0ecf7;
+        }
+
+        .final img {
+            width: 65px;
+            height: 65px;
+        }
+
+        .icons {
+            display: flex;
+            gap: 15px;
+        }
+
+        .icons img {
+            width: 28px;
+            height: 28px;
+        }
+
+        footer {
+            text-align: center;
+            background-color: #00284d;
+            color: white;
+            padding: 18px;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+
+        <img src="logo.png" alt="TECHNOVA logo">
+
+        <div>
+            <h1>TECHNOVA<br>Solutions</h1>
+        </div>
+
+        <nav class="nav">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="service.html">Services</a>
+            <a href="project.html">Projects</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+
+    </header>
+    <h1>Our services</h1>
+    <p>We provide proffessional IT services to our clients.</p>
+    <div class="services">
+
+        <div class="service">
+            <img src="Cyber security.jpg" alt="Cyber security">
+            <h2>Cyber security</h2>
+            <p>We help protect computer and Digital information.</p>
+        </div>
+        <div class="service">
+            <img src="Graphic design.jpg" alt="Graphics design">
+            <h2>Graphics design</h2>
+            <p>We design Logos,posters and Banners for different organisations.</p>
+        </div>
+        <div class="service">
+            <img src="IT Support.jpg" alt="IT Support">
+            <h2>Our IT Support</h2>
+            <p>We help to solve computer problems/issues for the Softwares.</p>
+        </div>
+        <div class="service">
+            <img src="Net working.jpg" alt="Network">
+            <h2>Networking services</h2>
+            <p>We connect computers and devices to share information between different people or organisations.</p>
+        </div>
+        <div class="service">
+            <img src="Software dev.jpg" alt="Software dev">
+            <h2>Our software development services</h2>
+            <p>We develop Softwares for different purposes.</p>
+        </div>
+        <div class="service">
+            <img src="Web devs.jpg" alt="website development">
+            <h2>Our website developers</h2>
+            <p>We create websites for businesses and organisations.</p>
+        </div>
+    </div>
+    <section class="ending">
+
+        <div class="final">
+
+            <img src="logo.png" alt="TECHNOVA logo">
+
+            <h1>TECHNOVA</h1>
+
+            <p>Solutions</p>
+
+        </div>
+
+
+        <div>
+
+            <h1>Contact Us</h1>
+
+            <p>
+                Kigali, Rwanda<br>
+                technova@gmail.com<br>
+                0739033838
+            </p>
+
+        </div>
+
+
+        <div>
+
+            <h1>Follow Us</h1>
+
+            <div class="icons">
+
+                <a href="https://www.instagram.com">
+                    <img src="instagram.svg" alt="Instagram">
+                </a>
+
+                <a href="https://www.youtube.com">
+                    <img src="youtube.svg" alt="YouTube">
+                </a>
+
+                <a href="https://www.x.com">
+                    <img src="twitter icon.svg" alt="X">
+                </a>
+
+                <a href="https://www.linkedin.com">
+                    <img src="linkedin.svg" alt="LinkedIn">
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <footer>
+
+        &copy; 2026 TECHNOVA Solutions. All rights reserved.
+
+    </footer>
+
+</body>
+</html>

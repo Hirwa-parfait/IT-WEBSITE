@@ -6,6 +6,21 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>contact</title>
     <style>
+         * {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            background-color: white;
+            color: #333;
+        }
         header {
             display: flex;
             align-items: center;
@@ -38,8 +53,9 @@
             font-weight: bold;
         }
 
-        /* Contact introduction */
-
+        .nav a:hover {
+            color: #0074d9;
+        }
         .contact-intro {
             text-align: center;
             padding: 40px 20px;
@@ -58,7 +74,7 @@
         }
 
 
-        /* Main contact section */
+        
 
         .contact-section {
             display: flex;
@@ -69,7 +85,7 @@
         }
 
 
-        /* Contact information */
+        
 
         .contact-info {
             flex: 1;
@@ -98,7 +114,7 @@
         }
 
 
-        /* Contact form */
+        
 
         .contact-form {
             flex: 1;
@@ -225,7 +241,7 @@
         }
 
 
-        /* Responsive design */
+        
 
         @media (max-width: 700px) {
 
@@ -257,8 +273,6 @@
 
     </header>
 
-    <!-- Contact introduction -->
-
     <section class="contact-intro">
 
         <h2>Contact Us</h2>
@@ -272,12 +286,9 @@
 
     </section>
 
-
-    <!-- Main contact section -->
-
     <section class="contact-section">
 
-        <!-- Company contact information -->
+        
 
         <div class="contact-info">
 
@@ -325,9 +336,6 @@
             </div>
 
         </div>
-
-
-        <!-- Customer message form -->
 
         <div class="contact-form">
 
@@ -390,9 +398,6 @@
         </div>
 
     </section>
-
-
-    <!-- Additional contact message -->
 
     <section class="contact-bottom">
 
