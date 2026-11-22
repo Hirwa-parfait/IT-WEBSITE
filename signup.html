@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SIGNUP</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            height: 100vh;
+            background-color: rgb(6, 6, 48);
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: Arial, sans-serif;
+            gap:20px;
+            flex-direction: column;
+        }
+        .signup{
+            background-color: aliceblue;
+            width:350px;
+            height:500px;
+            border-radius: 15px;
+            box-shadow: 0 3px 12px rgb(1, 1, 23);
+            gap:20px;
+            padding:35px;
+            text-align: left;
+        }
+        .email{
+            width:250px;
+            height:40px;
+            border-radius: 15px;
+            border:solid 3px rgb(2, 2, 18);
+        }
+        .password{
+            width:250px;
+            height:40px;
+            border-radius: 15px;
+            border:solid 3px rgb(2, 2, 18);
+        }
+        .signupbtn{
+            display: inline-block;
+            background-color: #004b91;
+            color: white;
+            padding: 12px 22px;
+            text-decoration: none;
+            border-radius: 5px;
+            border:none;
+        }
+        .signupbtn:hover{
+            background-color: #266aaa;
+        }
+        .name{
+            width:250px;
+            height:40px;
+            border-radius: 15px;
+            border:solid 3px rgb(2, 2, 18);
+        }
+    </style>
+</head>
+<body>
+    <center>
+        <section class="signup">
+            <h1>SIGNUP</h1>
+            <lebel>Name</lebel>
+            <input type="text" class="name" placeholder="Enter names"><br><br>
+            <lebel>E-mail</lebel><br>
+            <input type="text" class="email" placeholder="Enter e-mail"><br><br>
+            <lebel>Password</lebel><br>
+            <input type="password" class="password" placeholder="Enter password"><br><br><br>
+            <button class="signupbtn">SIGNUP</button>
+        </section>
+    </center>
+</body>
+</html>
