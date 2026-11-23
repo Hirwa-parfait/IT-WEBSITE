@@ -163,12 +163,19 @@
             overflow: hidden;
             box-shadow: 0 3px 12px rgba(0,0,0,0.1);
             text-align: left;
+            transition:0.3s;
+        }
+        .project-card:hover{
+            transform: translateY(-7px);
         }
 
         .project-card img {
             width: 100%;
             height: 170px;
             object-fit: cover;
+        }
+        .project-intro{
+            padding: 18px;
         }
 
         
@@ -308,30 +315,30 @@
             color: #0056a6;
         }
 
-        .faq {
+        .question {
             padding: 60px 10%;
         }
 
-        .faq h2 {
+        .question h2 {
             text-align: center;
             color: #0056a6;
             font-size: 30px;
         }
 
-        .faq details {
+        .question details {
             background-color: #f1f7ff;
             padding: 18px;
             margin: 15px 0;
             border-radius: 7px;
         }
 
-        .faq summary {
+        .question summary {
             color: #0056a6;
             font-weight: bold;
             cursor: pointer;
         }
 
-        .faq details p {
+        .question details p {
             line-height: 1.7;
         }
 
@@ -528,9 +535,9 @@
             <p>
                 TECHNOVA Solutions is an IT company based in
                 Kigali. We build websites and software, set up
-                computer networks, protect systems from attacks
+                computer networks, protect systems from hackers
                 and design graphics for businesses that need
-                to look good and work well online.
+                logos and banners.
             </p>
 
             <button class="learn">Learn more</button>
@@ -544,7 +551,7 @@
 
             <ol>
                 <li>Web development</li>
-                <li>Cloud solutions</li>
+                <li>Designing graphics</li>
                 <li>Cybersecurity</li>
                 <li>Networking services</li>
             </ol>
@@ -553,7 +560,7 @@
 
     </section>
 
-    <section class="projects" id="projects">
+    <section class="projects">
 
         <h2>Our Projects</h2>
 
@@ -564,6 +571,7 @@
             <div class="project-card">
 
                 <img src="assets/projects/sod.jpg" alt="Website project">
+                <div class="project-intro">
 
                 <h3>Website Development</h3>
 
@@ -574,11 +582,13 @@
                 </p>
 
             </div>
+            </div>
 
 
             <div class="project-card">
 
                 <img src="assets/projects/CYBER.jpg" alt="Software project">
+                <div class="project-intro">
 
                 <h3>Cybersecurity</h3>
 
@@ -589,11 +599,12 @@
                 </p>
 
             </div>
-
+            </div>
 
             <div class="project-card">
 
                 <img src="assets/projects/graphic.jpg" alt="Graphic design project">
+                <div class="project-intro">
 
                 <h3>Graphic Design</h3>
 
@@ -601,6 +612,7 @@
                     We make logos, posters and adverts that
                     help your brand get noticed.
                 </p>
+                </div>
 
             </div>
 
@@ -650,11 +662,11 @@
             <h1>Why Choose Us?</h1>
 
             <ul>
-                <li>A team that knows its work</li>
-                <li>Ideas that fit your business</li>
-                <li>Help whenever you need it</li>
+                <li>We have a team that knows its work</li>
+                <li>Ideas that are suitable for your business</li>
+                <li>We help you whenever you need us</li>
                 <li>Prices small businesses can afford</li>
-                <li>Clients who come back to us</li>
+                <li>We provide standardised products</li>
             </ul>
 
             <h4>
@@ -687,7 +699,7 @@
 
             <div class="team-card">
 
-                <img src="assets/team/profile.png" alt="Web Developer">
+                <img src="assets/team/joseph.jpg" alt="Web Developer">
 
                 <h3>MWISENEZA Joseph</h3>
 
@@ -772,7 +784,7 @@
 
     </section>
 
-    <section class="faq">
+    <section class="question">
 
         <h2>Frequently Asked Questions</h2>
 

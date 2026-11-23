@@ -66,6 +66,11 @@
         .sign:hover{
             color:#78acdc
         }
+        .forgot{
+            font-size: medium;
+            position:absolute;
+            left:48%;
+        }
     </style>
 </head>
 
@@ -74,11 +79,12 @@
         <section class="login">
             <h1>Login</h1>
             <lebel>E-mail</lebel><br>
-            <input type="text" class="email" placeholder="Enter e-mail">
+            <input type="text" class="email" placeholder="Enter e-mail"><br><br>
             <lebel>Password</lebel><br>
             <input type="password" class="password" placeholder="Enter password"><br><br><br>
             <button class="loginbtn">Login</button>
-            <p>If you don't have account <span class="sign"> SIGNUP</span></p>
+            <p class="forgot">Forgot password?</p><br><br><br>
+            <p>If you don't have account <a class="sign" href="signup.html"> SIGNUP</a></p>
         </section>
     </center>
 </body>
